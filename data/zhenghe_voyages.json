@@ -1,0 +1,593 @@
+{
+  "title": "郑和下西洋航海轨迹（1405-1433年）",
+  "events": [
+    {
+      "date": "1405-07-11",
+      "voyage": 1,
+      "movementType": "出发",
+      "event": "第一次下西洋：郑和率领船队从南京龙江港出发，船队共有大小船只208艘，官兵27800余人",
+      "coordinates": {
+        "start": null,
+        "end": { "port": "中国 南京" },
+        "transit": []
+      },
+      "verification": "《明史·郑和传》"
+    },
+    {
+      "date": "1405-08",
+      "voyage": 1,
+      "movementType": "航行",
+      "event": "船队抵达太仓刘家港，补给物资，等待出海",
+      "coordinates": {
+        "start": { "port": "中国 南京" },
+        "end": { "port": "中国 太仓" },
+        "transit": []
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1405-09",
+      "voyage": 1,
+      "movementType": "航行",
+      "event": "船队南下抵达福州长乐港，在此候风等待东北季风",
+      "coordinates": {
+        "start": { "port": "中国 太仓" },
+        "end": { "port": "中国 福州" },
+        "transit": []
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1405-12",
+      "voyage": 1,
+      "movementType": "航行",
+      "event": "乘东北季风从长乐出海，经南海抵达占城（今越南中南部）",
+      "coordinates": {
+        "start": { "port": "中国 福州" },
+        "end": { "port": "占城" },
+        "transit": []
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1406-01",
+      "voyage": 1,
+      "movementType": "贸易",
+      "event": "在占城进行贸易活动，与当地国王交换礼物，宣扬大明国威",
+      "coordinates": {
+        "start": { "port": "占城" },
+        "end": { "port": "占城" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1406-02",
+      "voyage": 1,
+      "movementType": "航行",
+      "event": "船队继续南下，经暹罗湾抵达满剌加（今马六甲）",
+      "coordinates": {
+        "start": { "port": "占城" },
+        "end": { "port": "满剌加" },
+        "transit": [ { "port": "暹罗" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1406-03",
+      "voyage": 1,
+      "movementType": "贸易",
+      "event": "在满剌加设立官厂，作为船队补给和贸易中转站",
+      "coordinates": {
+        "start": { "port": "满剌加" },
+        "end": { "port": "满剌加" },
+        "transit": []
+      },
+      "verification": "《西洋番国志》"
+    },
+    {
+      "date": "1406-04",
+      "voyage": 1,
+      "movementType": "航行",
+      "event": "穿越马六甲海峡，抵达苏门答腊岛的旧港（今巨港）",
+      "coordinates": {
+        "start": { "port": "满剌加" },
+        "end": { "port": "旧港" },
+        "transit": []
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1406-05",
+      "voyage": 1,
+      "movementType": "贸易",
+      "event": "在旧港剿灭海盗陈祖义，生擒其首领，维护海上航道安全",
+      "coordinates": {
+        "start": { "port": "旧港" },
+        "end": { "port": "旧港" },
+        "transit": []
+      },
+      "verification": "《明史·郑和传》"
+    },
+    {
+      "date": "1406-06",
+      "voyage": 1,
+      "movementType": "航行",
+      "event": "船队横渡印度洋，抵达锡兰（今斯里兰卡）",
+      "coordinates": {
+        "start": { "port": "旧港" },
+        "end": { "port": "锡兰" },
+        "transit": [ { "port": "苏门答腊" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1406-08",
+      "voyage": 1,
+      "movementType": "航行",
+      "event": "从锡兰继续西行，抵达印度西海岸的古里（今卡利卡特）",
+      "coordinates": {
+        "start": { "port": "锡兰" },
+        "end": { "port": "古里" },
+        "transit": [ { "port": "柯枝" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1406-10",
+      "voyage": 1,
+      "movementType": "贸易",
+      "event": "在古里进行大规模贸易活动，与当地国王建立友好关系，这是第一次航行的最远点",
+      "coordinates": {
+        "start": { "port": "古里" },
+        "end": { "port": "古里" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1407-06",
+      "voyage": 1,
+      "movementType": "返航",
+      "event": "第一次下西洋返航，船队携带各国贡品和使节返回南京",
+      "coordinates": {
+        "start": { "port": "古里" },
+        "end": { "port": "中国 南京" },
+        "transit": [ { "port": "满剌加" }, { "port": "中国 福州" } ]
+      },
+      "verification": "《明史》"
+    },
+    {
+      "date": "1407-10",
+      "voyage": 2,
+      "movementType": "出发",
+      "event": "第二次下西洋：郑和再次率船队从南京出发，此次主要任务是送各国使节回国",
+      "coordinates": {
+        "start": null,
+        "end": { "port": "中国 南京" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1407-12",
+      "voyage": 2,
+      "movementType": "航行",
+      "event": "船队经福州出海，再次抵达占城",
+      "coordinates": {
+        "start": { "port": "中国 南京" },
+        "end": { "port": "占城" },
+        "transit": [ { "port": "中国 福州" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1408-02",
+      "voyage": 2,
+      "movementType": "航行",
+      "event": "经满剌加、苏门答腊，抵达锡兰",
+      "coordinates": {
+        "start": { "port": "占城" },
+        "end": { "port": "锡兰" },
+        "transit": [ { "port": "满剌加" }, { "port": "苏门答腊" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1408-04",
+      "voyage": 2,
+      "movementType": "贸易",
+      "event": "船队到达古里，再次与当地进行贸易活动",
+      "coordinates": {
+        "start": { "port": "锡兰" },
+        "end": { "port": "古里" },
+        "transit": []
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1409-07",
+      "voyage": 2,
+      "movementType": "返航",
+      "event": "第二次下西洋返航，船队安全返回南京",
+      "coordinates": {
+        "start": { "port": "古里" },
+        "end": { "port": "中国 南京" },
+        "transit": [ { "port": "满剌加" } ]
+      },
+      "verification": "《明史》"
+    },
+    {
+      "date": "1409-10",
+      "voyage": 3,
+      "movementType": "出发",
+      "event": "第三次下西洋：郑和率船队出发，此次船队规模更大",
+      "coordinates": {
+        "start": null,
+        "end": { "port": "中国 南京" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1409-12",
+      "voyage": 3,
+      "movementType": "航行",
+      "event": "船队经福州长乐出海，抵达占城",
+      "coordinates": {
+        "start": { "port": "中国 南京" },
+        "end": { "port": "占城" },
+        "transit": [ { "port": "中国 福州" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1410-02",
+      "voyage": 3,
+      "movementType": "航行",
+      "event": "经满剌加海峡，抵达锡兰岛",
+      "coordinates": {
+        "start": { "port": "占城" },
+        "end": { "port": "锡兰" },
+        "transit": [ { "port": "满剌加" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1410-04",
+      "voyage": 3,
+      "movementType": "贸易",
+      "event": "锡兰国王亚烈苦奈儿企图劫持船队，郑和率军击败锡兰军，生擒国王",
+      "coordinates": {
+        "start": { "port": "锡兰" },
+        "end": { "port": "锡兰" },
+        "transit": []
+      },
+      "verification": "《明史·郑和传》"
+    },
+    {
+      "date": "1411-06",
+      "voyage": 3,
+      "movementType": "返航",
+      "event": "第三次下西洋返航，将锡兰国王押解回京，后由明成祖释放遣返",
+      "coordinates": {
+        "start": { "port": "锡兰" },
+        "end": { "port": "中国 南京" },
+        "transit": [ { "port": "满剌加" }, { "port": "中国 福州" } ]
+      },
+      "verification": "《明史》"
+    },
+    {
+      "date": "1413-11",
+      "voyage": 4,
+      "movementType": "出发",
+      "event": "第四次下西洋：郑和率船队出发，此次航程将延伸至波斯湾和东非海岸",
+      "coordinates": {
+        "start": null,
+        "end": { "port": "中国 南京" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1414-01",
+      "voyage": 4,
+      "movementType": "航行",
+      "event": "船队经福州出海，抵达占城",
+      "coordinates": {
+        "start": { "port": "中国 南京" },
+        "end": { "port": "占城" },
+        "transit": [ { "port": "中国 福州" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1414-03",
+      "voyage": 4,
+      "movementType": "航行",
+      "event": "经满剌加、苏门答腊，横渡印度洋抵达古里",
+      "coordinates": {
+        "start": { "port": "占城" },
+        "end": { "port": "古里" },
+        "transit": [ { "port": "满剌加" }, { "port": "苏门答腊" }, { "port": "锡兰" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1414-06",
+      "voyage": 4,
+      "movementType": "航行",
+      "event": "从古里继续西行，抵达忽鲁谟斯（今霍尔木兹），这是船队首次到达波斯湾",
+      "coordinates": {
+        "start": { "port": "古里" },
+        "end": { "port": "忽鲁谟斯" },
+        "transit": [ { "port": "祖法儿" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1414-08",
+      "voyage": 4,
+      "movementType": "贸易",
+      "event": "在忽鲁谟斯进行贸易，采购珍珠、宝石、香料等货物",
+      "coordinates": {
+        "start": { "port": "忽鲁谟斯" },
+        "end": { "port": "忽鲁谟斯" },
+        "transit": []
+      },
+      "verification": "《西洋番国志》"
+    },
+    {
+      "date": "1415-07",
+      "voyage": 4,
+      "movementType": "返航",
+      "event": "第四次下西洋返航，途经榜葛剌（今孟加拉），船队满载而归",
+      "coordinates": {
+        "start": { "port": "忽鲁谟斯" },
+        "end": { "port": "中国 南京" },
+        "transit": [ { "port": "古里" }, { "port": "榜葛剌" }, { "port": "满剌加" } ]
+      },
+      "verification": "《明史》"
+    },
+    {
+      "date": "1417-05",
+      "voyage": 5,
+      "movementType": "出发",
+      "event": "第五次下西洋：郑和率船队出发，此次将访问更多非洲沿岸国家",
+      "coordinates": {
+        "start": null,
+        "end": { "port": "中国 南京" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1417-07",
+      "voyage": 5,
+      "movementType": "航行",
+      "event": "船队经福州出海，经占城、满剌加抵达苏门答腊",
+      "coordinates": {
+        "start": { "port": "中国 南京" },
+        "end": { "port": "苏门答腊" },
+        "transit": [ { "port": "中国 福州" }, { "port": "占城" }, { "port": "满剌加" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1417-10",
+      "voyage": 5,
+      "movementType": "航行",
+      "event": "横渡印度洋抵达古里，然后继续西行至阿丹（今亚丁）",
+      "coordinates": {
+        "start": { "port": "苏门答腊" },
+        "end": { "port": "阿丹" },
+        "transit": [ { "port": "锡兰" }, { "port": "古里" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1418-01",
+      "voyage": 5,
+      "movementType": "航行",
+      "event": "从阿丹南下，抵达东非的木骨都束（今摩加迪沙），这是船队到达的最远点之一",
+      "coordinates": {
+        "start": { "port": "阿丹" },
+        "end": { "port": "木骨都束" },
+        "transit": []
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1418-03",
+      "voyage": 5,
+      "movementType": "航行",
+      "event": "沿东非海岸南下，抵达麻林（今马林迪），当地国王献上长颈鹿作为贡品",
+      "coordinates": {
+        "start": { "port": "木骨都束" },
+        "end": { "port": "麻林" },
+        "transit": [ { "port": "卜剌哇" } ]
+      },
+      "verification": "《西洋番国志》"
+    },
+    {
+      "date": "1419-07",
+      "voyage": 5,
+      "movementType": "返航",
+      "event": "第五次下西洋返航，携带长颈鹿等珍奇动物返回南京，轰动朝野",
+      "coordinates": {
+        "start": { "port": "麻林" },
+        "end": { "port": "中国 南京" },
+        "transit": [ { "port": "古里" }, { "port": "满剌加" }, { "port": "中国 福州" } ]
+      },
+      "verification": "《明史》"
+    },
+    {
+      "date": "1421-03",
+      "voyage": 6,
+      "movementType": "出发",
+      "event": "第六次下西洋：郑和率船队出发，护送各国使节回国",
+      "coordinates": {
+        "start": null,
+        "end": { "port": "中国 南京" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1421-05",
+      "voyage": 6,
+      "movementType": "航行",
+      "event": "船队经福州出海，经占城抵达满剌加",
+      "coordinates": {
+        "start": { "port": "中国 南京" },
+        "end": { "port": "满剌加" },
+        "transit": [ { "port": "中国 福州" }, { "port": "占城" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1421-08",
+      "voyage": 6,
+      "movementType": "航行",
+      "event": "船队分成多支分队，分别前往不同目的地，主队前往忽鲁谟斯",
+      "coordinates": {
+        "start": { "port": "满剌加" },
+        "end": { "port": "忽鲁谟斯" },
+        "transit": [ { "port": "苏门答腊" }, { "port": "锡兰" }, { "port": "古里" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1422-01",
+      "voyage": 6,
+      "movementType": "航行",
+      "event": "分队抵达东非沿岸，访问木骨都束、麻林等地",
+      "coordinates": {
+        "start": { "port": "忽鲁谟斯" },
+        "end": { "port": "麻林" },
+        "transit": [ { "port": "阿丹" }, { "port": "木骨都束" } ]
+      },
+      "verification": "《西洋番国志》"
+    },
+    {
+      "date": "1422-08",
+      "voyage": 6,
+      "movementType": "返航",
+      "event": "第六次下西洋返航，各分队会合后返回南京",
+      "coordinates": {
+        "start": { "port": "麻林" },
+        "end": { "port": "中国 南京" },
+        "transit": [ { "port": "古里" }, { "port": "满剌加" } ]
+      },
+      "verification": "《明史》"
+    },
+    {
+      "date": "1431-01",
+      "voyage": 7,
+      "movementType": "出发",
+      "event": "第七次下西洋：这是郑和最后一次远航，时年已60余岁，船队规模依然宏大",
+      "coordinates": {
+        "start": null,
+        "end": { "port": "中国 南京" },
+        "transit": []
+      },
+      "verification": "《明实录》"
+    },
+    {
+      "date": "1431-03",
+      "voyage": 7,
+      "movementType": "航行",
+      "event": "船队从南京出发，经太仓刘家港抵达福州长乐",
+      "coordinates": {
+        "start": { "port": "中国 南京" },
+        "end": { "port": "中国 福州" },
+        "transit": [ { "port": "中国 太仓" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1432-01",
+      "voyage": 7,
+      "movementType": "航行",
+      "event": "船队从长乐出海，经占城抵达满剌加",
+      "coordinates": {
+        "start": { "port": "中国 福州" },
+        "end": { "port": "满剌加" },
+        "transit": [ { "port": "占城" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1432-04",
+      "voyage": 7,
+      "movementType": "航行",
+      "event": "经苏门答腊、锡兰，抵达印度西海岸",
+      "coordinates": {
+        "start": { "port": "满剌加" },
+        "end": { "port": "古里" },
+        "transit": [ { "port": "苏门答腊" }, { "port": "锡兰" }, { "port": "柯枝" } ]
+      },
+      "verification": "《星槎胜览》"
+    },
+    {
+      "date": "1432-07",
+      "voyage": 7,
+      "movementType": "航行",
+      "event": "从古里出发，分队前往忽鲁谟斯和阿丹",
+      "coordinates": {
+        "start": { "port": "古里" },
+        "end": { "port": "忽鲁谟斯" },
+        "transit": [ { "port": "祖法儿" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1432-10",
+      "voyage": 7,
+      "movementType": "航行",
+      "event": "分队继续前往天方（今麦加），部分船员前往朝觐",
+      "coordinates": {
+        "start": { "port": "忽鲁谟斯" },
+        "end": { "port": "天方" },
+        "transit": [ { "port": "阿丹" } ]
+      },
+      "verification": "《西洋番国志》"
+    },
+    {
+      "date": "1433-03",
+      "voyage": 7,
+      "movementType": "航行",
+      "event": "分队访问东非沿岸，抵达木骨都束和麻林",
+      "coordinates": {
+        "start": { "port": "天方" },
+        "end": { "port": "麻林" },
+        "transit": [ { "port": "阿丹" }, { "port": "木骨都束" } ]
+      },
+      "verification": "《瀛涯胜览》"
+    },
+    {
+      "date": "1433-04",
+      "voyage": 7,
+      "movementType": "贸易",
+      "event": "郑和在古里病逝，享年约62岁，船队由副使王景弘率领继续完成任务",
+      "coordinates": {
+        "start": { "port": "麻林" },
+        "end": { "port": "古里" },
+        "transit": []
+      },
+      "verification": "《明史·郑和传》"
+    },
+    {
+      "date": "1433-07",
+      "voyage": 7,
+      "movementType": "返航",
+      "event": "第七次下西洋返航，船队在王景弘率领下安全返回南京，郑和下西洋就此终结",
+      "coordinates": {
+        "start": { "port": "古里" },
+        "end": { "port": "中国 南京" },
+        "transit": [ { "port": "满剌加" }, { "port": "中国 福州" } ]
+      },
+      "verification": "《明史》"
+    }
+  ]
+}

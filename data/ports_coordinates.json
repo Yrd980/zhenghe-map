@@ -1,0 +1,325 @@
+{
+  "metadata": {
+    "description": "郑和下西洋航海港口坐标数据",
+    "total_count": 45,
+    "coordinate_format": "[longitude, latitude]",
+    "source": "Historical records and modern geographic data"
+  },
+  "ports": [
+    {
+      "id": "1",
+      "name": "南京",
+      "ext_path": "中国 南京",
+      "coordinates": [118.78, 32.06],
+      "description": "明朝首都，船队出发港"
+    },
+    {
+      "id": "2",
+      "name": "太仓刘家港",
+      "ext_path": "中国 太仓",
+      "coordinates": [121.13, 31.46],
+      "description": "主要出海港口"
+    },
+    {
+      "id": "3",
+      "name": "福州长乐",
+      "ext_path": "中国 福州",
+      "coordinates": [119.52, 25.96],
+      "description": "候风港，等待季风"
+    },
+    {
+      "id": "4",
+      "name": "泉州",
+      "ext_path": "中国 泉州",
+      "coordinates": [118.67, 24.87],
+      "description": "古代海上丝绸之路起点"
+    },
+    {
+      "id": "5",
+      "name": "占城新州港",
+      "ext_path": "占城 新州港",
+      "coordinates": [109.19, 12.25],
+      "description": "今越南中南部"
+    },
+    {
+      "id": "6",
+      "name": "占城",
+      "ext_path": "占城",
+      "coordinates": [109.05, 13.77],
+      "description": "今越南中南部沿海"
+    },
+    {
+      "id": "7",
+      "name": "暹罗",
+      "ext_path": "暹罗",
+      "coordinates": [100.50, 13.75],
+      "description": "今泰国"
+    },
+    {
+      "id": "8",
+      "name": "满剌加",
+      "ext_path": "满剌加",
+      "coordinates": [102.25, 2.20],
+      "description": "今马来西亚马六甲"
+    },
+    {
+      "id": "9",
+      "name": "旧港",
+      "ext_path": "旧港",
+      "coordinates": [104.75, -2.99],
+      "description": "今印尼巨港"
+    },
+    {
+      "id": "10",
+      "name": "爪哇",
+      "ext_path": "爪哇",
+      "coordinates": [110.42, -6.97],
+      "description": "今印度尼西亚爪哇岛"
+    },
+    {
+      "id": "11",
+      "name": "苏门答腊",
+      "ext_path": "苏门答腊",
+      "coordinates": [101.45, 0.51],
+      "description": "今印度尼西亚苏门答腊岛"
+    },
+    {
+      "id": "12",
+      "name": "彭亨",
+      "ext_path": "彭亨",
+      "coordinates": [103.43, 3.81],
+      "description": "今马来西亚彭亨州"
+    },
+    {
+      "id": "13",
+      "name": "急兰丹",
+      "ext_path": "急兰丹",
+      "coordinates": [102.24, 6.13],
+      "description": "今马来西亚吉兰丹"
+    },
+    {
+      "id": "14",
+      "name": "锡兰",
+      "ext_path": "锡兰",
+      "coordinates": [79.86, 6.93],
+      "description": "今斯里兰卡科伦坡"
+    },
+    {
+      "id": "15",
+      "name": "柯枝",
+      "ext_path": "柯枝",
+      "coordinates": [76.26, 9.93],
+      "description": "今印度科钦"
+    },
+    {
+      "id": "16",
+      "name": "古里",
+      "ext_path": "古里",
+      "coordinates": [75.78, 11.25],
+      "description": "今印度卡利卡特"
+    },
+    {
+      "id": "17",
+      "name": "小葛兰",
+      "ext_path": "小葛兰",
+      "coordinates": [76.95, 8.89],
+      "description": "今印度奎隆"
+    },
+    {
+      "id": "18",
+      "name": "甘巴里",
+      "ext_path": "甘巴里",
+      "coordinates": [74.84, 12.87],
+      "description": "今印度芒格洛尔附近"
+    },
+    {
+      "id": "19",
+      "name": "阿丹",
+      "ext_path": "阿丹",
+      "coordinates": [45.03, 12.78],
+      "description": "今也门亚丁"
+    },
+    {
+      "id": "20",
+      "name": "忽鲁谟斯",
+      "ext_path": "忽鲁谟斯",
+      "coordinates": [56.27, 27.08],
+      "description": "今伊朗霍尔木兹"
+    },
+    {
+      "id": "21",
+      "name": "祖法儿",
+      "ext_path": "祖法儿",
+      "coordinates": [54.09, 17.02],
+      "description": "今阿曼佐法尔"
+    },
+    {
+      "id": "22",
+      "name": "木骨都束",
+      "ext_path": "木骨都束",
+      "coordinates": [45.34, 2.04],
+      "description": "今索马里摩加迪沙"
+    },
+    {
+      "id": "23",
+      "name": "卜剌哇",
+      "ext_path": "卜剌哇",
+      "coordinates": [44.03, 1.11],
+      "description": "今索马里布拉瓦"
+    },
+    {
+      "id": "24",
+      "name": "竹步",
+      "ext_path": "竹步",
+      "coordinates": [42.45, 0.06],
+      "description": "今索马里朱巴"
+    },
+    {
+      "id": "25",
+      "name": "麻林",
+      "ext_path": "麻林",
+      "coordinates": [40.12, -3.22],
+      "description": "今肯尼亚马林迪"
+    },
+    {
+      "id": "26",
+      "name": "慢八撒",
+      "ext_path": "慢八撒",
+      "coordinates": [39.66, -4.04],
+      "description": "今肯尼亚蒙巴萨"
+    },
+    {
+      "id": "27",
+      "name": "榜葛剌",
+      "ext_path": "榜葛剌",
+      "coordinates": [90.40, 23.81],
+      "description": "今孟加拉国"
+    },
+    {
+      "id": "28",
+      "name": "天方",
+      "ext_path": "天方",
+      "coordinates": [39.82, 21.42],
+      "description": "今沙特麦加"
+    },
+    {
+      "id": "29",
+      "name": "溜山",
+      "ext_path": "溜山",
+      "coordinates": [73.51, 4.17],
+      "description": "今马尔代夫"
+    },
+    {
+      "id": "30",
+      "name": "阿鲁",
+      "ext_path": "阿鲁",
+      "coordinates": [97.07, 5.55],
+      "description": "今印尼亚齐"
+    },
+    {
+      "id": "31",
+      "name": "南巫里",
+      "ext_path": "南巫里",
+      "coordinates": [97.15, 5.18],
+      "description": "今印尼班达亚齐附近"
+    },
+    {
+      "id": "32",
+      "name": "黎代",
+      "ext_path": "黎代",
+      "coordinates": [99.43, 2.10],
+      "description": "今苏门答腊东岸"
+    },
+    {
+      "id": "33",
+      "name": "那孤儿",
+      "ext_path": "那孤儿",
+      "coordinates": [98.67, 3.58],
+      "description": "今苏门答腊北部"
+    },
+    {
+      "id": "34",
+      "name": "苏禄",
+      "ext_path": "苏禄",
+      "coordinates": [121.00, 6.05],
+      "description": "今菲律宾苏禄群岛"
+    },
+    {
+      "id": "35",
+      "name": "渤泥",
+      "ext_path": "渤泥",
+      "coordinates": [114.94, 4.90],
+      "description": "今文莱"
+    },
+    {
+      "id": "36",
+      "name": "吕宋",
+      "ext_path": "吕宋",
+      "coordinates": [120.98, 14.60],
+      "description": "今菲律宾吕宋岛"
+    },
+    {
+      "id": "37",
+      "name": "龙牙门",
+      "ext_path": "龙牙门",
+      "coordinates": [103.85, 1.27],
+      "description": "今新加坡"
+    },
+    {
+      "id": "38",
+      "name": "龙涎屿",
+      "ext_path": "龙涎屿",
+      "coordinates": [95.33, 5.67],
+      "description": "今苏门答腊西北"
+    },
+    {
+      "id": "39",
+      "name": "翠兰屿",
+      "ext_path": "翠兰屿",
+      "coordinates": [92.73, 11.63],
+      "description": "今安达曼群岛"
+    },
+    {
+      "id": "40",
+      "name": "淡洋",
+      "ext_path": "淡洋",
+      "coordinates": [100.47, 5.41],
+      "description": "今马来西亚槟城附近"
+    },
+    {
+      "id": "41",
+      "name": "加异勒",
+      "ext_path": "加异勒",
+      "coordinates": [78.12, 9.28],
+      "description": "今印度东南海岸"
+    },
+    {
+      "id": "42",
+      "name": "沙里湾尼",
+      "ext_path": "沙里湾尼",
+      "coordinates": [77.73, 8.73],
+      "description": "今印度南部"
+    },
+    {
+      "id": "43",
+      "name": "比剌",
+      "ext_path": "比剌",
+      "coordinates": [73.30, 15.41],
+      "description": "今印度果阿附近"
+    },
+    {
+      "id": "44",
+      "name": "剌撒",
+      "ext_path": "剌撒",
+      "coordinates": [44.21, 14.80],
+      "description": "今也门"
+    },
+    {
+      "id": "45",
+      "name": "默德那",
+      "ext_path": "默德那",
+      "coordinates": [39.61, 24.47],
+      "description": "今沙特麦地那"
+    }
+  ]
+}
